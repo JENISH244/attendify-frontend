@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+  background-color: var(--backgroundColor) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =============================
+   DESIGN SYSTEM - TEAL/EMERALD THEME
+   ============================= */
+
+:root {
+  /* === BRAND COLORS === */
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --primary-light: #14b8a6;
+  --primary-50: #f0fdfa;
+  --primary-100: #ccfbf1;
+  --primary-200: #99f6e4;
+  --primary-500: #14b8a6;
+  --primary-600: #0d9488;
+  --primary-700: #0f766e;
+
+  --accent: #10b981;
+  --accent-dark: #059669;
+  --accent-light: #34d399;
+
+  /* === TEXT COLORS === */
+  --textColor: #0f172a;
+  --textSecondary: #475569;
+  --textMuted: #94a3b8;
+
+  /* === BACKGROUNDS === */
+  --backgroundColor: #f8fafc;
+  --surfaceColor: #ffffff;
+  --hoverBackgroundColor: #f0fdfa;
+  --selectedBackgroundColor: #ccfbf1;
+
+  /* === SIDEBAR (DARK) === */
+  --sidebarBg: #0f172a;
+  --sidebarBorder: #1e293b;
+  --sidebarText: #94a3b8;
+  --sidebarTextHover: #f1f5f9;
+  --sidebarActive: #0d9488;
+  --sidebarActiveBg: rgba(13, 148, 136, 0.15);
+  --sidebarActiveText: #5eead4;
+  --sidebarHoverBg: rgba(255, 255, 255, 0.05);
+  --sidebarHeaderBg: #0f172a;
+  --sidebarBottomBg: #1e293b;
+
+  /* === BORDERS === */
+  --borderColor: #0d9488;
+  --borderLight: #e2e8f0;
+  --inputBorderColor: #cbd5e1;
+
+  /* === SHADOWS === */
+  --boxShadow: 0 4px 14px rgba(13, 148, 136, 0.08);
+  --cardBoxShadow: 0 4px 24px -2px rgba(15, 23, 42, 0.08), 0 2px 8px -1px rgba(0, 0, 0, 0.04);
+  --cardHoverShadow: 0 8px 32px -4px rgba(13, 148, 136, 0.15), 0 4px 12px -2px rgba(0, 0, 0, 0.06);
+  --navShadow: 0 1px 0 #e2e8f0;
+
+  /* === STATUS COLORS === */
+  --redShadeBg: #fef2f2;
+  --redShadeColor: #ef4444;
+  --greenShadeBg: #ecfdf5;
+  --greenShadeColor: #10b981;
+  --yellowShadeBg: #fffbeb;
+  --yellowShadeColor: #f59e0b;
+  --blueShadeBg: #eff6ff;
+  --blueShadeColor: #3b82f6;
+  --grayShadeBg: #f8fafc;
+  --grayShadeColor: #64748b;
+  --tealShadeBg: #f0fdfa;
+  --tealShadeColor: #0d9488;
+
+  /* === GRADIENTS === */
+  --primaryGradient: linear-gradient(135deg, #0f766e 0%, #14b8a6 50%, #34d399 100%);
+  --accentGradient: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  --heroGradient: linear-gradient(135deg, #0f172a 0%, #134e4a 60%, #0d9488 100%);
+  --cardGradient: linear-gradient(145deg, #f0fdfa 0%, #ffffff 100%);
+
+  /* === TABLE === */
+  --tableHeaderBackgroundColor: #f8fafc;
+  --tableRowHoverColor: #f0fdfa;
+
+  /* === BUTTONS === */
+  --purpleShadeBg: #0d9488;
+  --purpleShadeBg2: #99f6e4;
+
+  /* === SUCCESS === */
+  --successTextColor: #059669;
+  --successBgColor: #ecfdf5;
+
+  /* === TEXT FIELDS === */
+  --textFieldBorderColor: #e2e8f0;
+  --textFieldFocusBorderColor: #0d9488;
+}
+
+/* =============================
+   SCROLLBAR
+   ============================= */
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+
+/* =============================
+   OVERRIDES
+   ============================= */
+
+.css-1lwhjos-MuiPaper-root-MuiDrawer-paper {
+  border: none !important;
+}
+
+.css-1ulznza-MuiListItemAvatar-root {
+  min-width: 45px !important;
+}
+
+.css-1hyc0le-MuiListItem-root {
+  padding: 4px 10px !important;
+}
+
+/* =============================
+   CUSTOM FORM FIELDS
+   ============================= */
+
+.custom-textfield .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--primary);
+}
+
+.custom-textfield .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: none;
+  outline: none;
+}
+
+.custom-textfield .react-datepicker__close-icon {
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.custom-textfield.react-datepicker__close-icon-fix .react-datepicker__close-icon {
+  right: 15px !important;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* =============================
+   QUILL EDITOR
+   ============================= */
+
+.custom-quill .ql-toolbar {
+  border-radius: 10px 10px 0 0;
+  background: #f0fdfa;
+  border: none;
+  border-bottom: 1.5px solid #ccfbf1;
+  padding: 8px 12px;
+}
+
+.custom-quill .ql-container {
+  border-radius: 0 0 10px 10px;
+  background: #f8fafc;
+  border: none;
+  min-height: 120px;
+  font-family: inherit;
+}
+
+.custom-quill .ql-container.ql-snow {
+  border: none;
+}
+
+.custom-quill .ql-toolbar.ql-snow {
+  border: none;
+}
+
+.custom-quill .ql-container:focus-within {
+  box-shadow: 0 0 0 2px var(--primary);
+  border-color: var(--primary);
+}
+
+.custom-quill .ql-editor {
+  min-height: 100px;
+  font-size: 1rem;
+  color: var(--textColor);
+}
+
+.custom-quill .ql-picker-label {
+  color: var(--primary) !important;
+}
+
+.custom-quill .ql-active,
+.custom-quill .ql-picker-item.ql-selected {
+  color: var(--primary) !important;
+}
+
+.custom-quill .ql-toolbar button.ql-active {
+  background: #ccfbf1 !important;
+  color: var(--primary) !important;
+}
+
+/* =============================
+   CUSTOM DATEPICKER
+   ============================= */
+
+.custom-datepicker-calendar .react-datepicker__day.custom-datepicker-selected,
+.custom-datepicker-calendar .react-datepicker__day--in-selecting-range,
+.custom-datepicker-calendar .react-datepicker__day--in-range {
+  background-color: var(--primary) !important;
+  color: #fff !important;
+  border-radius: 6px !important;
+}
+
+.custom-datepicker-calendar .react-datepicker__day.custom-datepicker-selected:hover,
+.custom-datepicker-calendar .react-datepicker__day--in-selecting-range:hover,
+.custom-datepicker-calendar .react-datepicker__day--in-range:hover {
+  background-color: var(--primary-light) !important;
+  color: #fff !important;
+}
+
+.custom-datepicker-calendar .react-datepicker__day.custom-datepicker-day:hover {
+  background-color: var(--primary-100) !important;
+  color: var(--primary) !important;
+  border-radius: 6px !important;
+}
+
+/* =============================
+   AUTH PAGE ANIMATIONS
+   ============================= */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+/* =============================
+   GENERAL CARD HOVER EFFECT
+   ============================= */
+
+.hover-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cardHoverShadow);
+}
